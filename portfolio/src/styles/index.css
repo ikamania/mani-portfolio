@@ -29,6 +29,33 @@ section {
   }
 }
 
+.diagonal-grid {
+  background-color: var(--color-background);
+  position: relative;
+  isolation: isolate;
+}
+
+.diagonal-grid::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      transparent 0,
+      transparent 31px,
+      color-mix(in srgb, var(--color-border) 20%, transparent) 32px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      transparent 0,
+      transparent 31px,
+      color-mix(in srgb, var(--color-border) 20%, transparent) 32px
+    )
+}
+
 @theme {
   --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
   --font-grotesk: var(--font-sans);

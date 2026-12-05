@@ -11,7 +11,7 @@ import Projects from "../components/Projects"
 
 function Home() {
   return (
-    <main className="w-full bg-background font-grotesk">
+    <main className="w-full font-grotesk diagonal-grid">
       <ThemeToggle />
 
       <Section id="home">
